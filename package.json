@@ -1,0 +1,24 @@
+{
+  "name": "monosnitch",
+  "version": "0.1.0",
+  "description": "Snitches on who a website talks to. No tracking, no storage, no dependencies.",
+  "type": "module",
+  "bin": {
+    "monosnitch": "./monosnitch.js"
+  },
+  "files": ["monosnitch.js", "LICENSE", "README.md"],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["privacy", "trackers", "audit", "cli", "third-party", "cookies"],
+  "author": "MonoZero",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mono-Zero/monosnitch.git"
+  },
+  "homepage": "https://github.com/Mono-Zero/monosnitch#readme",
+  "bugs": {
+    "url": "https://github.com/Mono-Zero/monosnitch/issues"
+  }
+}
