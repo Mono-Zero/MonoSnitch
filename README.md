@@ -63,6 +63,17 @@ And the same page with `--json`:
   "note": "static HTML only; JavaScript-injected trackers and cookies are not shown"
 }
 ```
+## Installing right now
+
+MonoSnitch isn't on npm yet. My signup is being blocked as a suspected bot, so `npx monosnitch` won't work for now.
+
+Run it straight from GitHub instead (needs Node 20+ and git):
+
+```
+npx github:Mono-Zero/monosnitch example.com
+```
+
+Same flags, same output. Once the npm account goes through, this section goes away.
 
 ## What it can't see
 
